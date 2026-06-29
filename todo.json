@@ -1,0 +1,67 @@
+{
+  "appName": "CLI TodoList",
+  "version": "1.0.0",
+  "user": "developer_01",
+  "tasks": [
+    {
+      "id": 1,
+      "description": "Learn how fs.readFile works in Node.js",
+      "status": "completed",
+      "priority": "high"
+    },
+    {
+      "id": 2,
+      "description": "Parse a JSON file using JSON.parse()",
+      "status": "completed",
+      "priority": "high"
+    },
+    {
+      "id": 3,
+      "description": "Build the add and delete commands for the CLI",
+      "status": "pending",
+      "priority": "medium"
+    },
+    {
+      "id": 4,
+      "description": "Add try...catch blocks to handle bad JSON formatting",
+      "status": "pending",
+      "priority": "high"
+    },
+    {
+      "id": 5,
+      "description": "buy phone",
+      "status": "pending",
+      "priority": "normal"
+    },
+    {
+      "id": 6,
+      "description": "buy car",
+      "status": "pending",
+      "priority": "normal"
+    },
+    {
+      "id": 7,
+      "description": "buy chain",
+      "status": "pending",
+      "priority": "normal"
+    },
+    {
+      "id": 8,
+      "description": "walking 20 min",
+      "status": "pending",
+      "priority": {
+        "priority": "high"
+      }
+    },
+    {
+      "id": 9,
+      "description": "walking in forest",
+      "status": "pending"
+    },
+    {
+      "id": 10,
+      "description": "buy chain",
+      "status": "pending"
+    }
+  ]
+}
